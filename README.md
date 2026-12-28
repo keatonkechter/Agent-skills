@@ -6,6 +6,9 @@ Place to host all my agent skills for all my different AI platforms.
 
 | Skill | Description |
 | --- | --- |
+| [`craft-design`](./skills/craft-design/SKILL.md) | Visual art direction and 5-style hero-screen preview skill (Apple-esque, Anthropic-esque, Google-esque, Figma-esque, and a bespoke Wildcard) with light/dark modes and desktop + mobile layouts. |
+| [`craft-intent`](./skills/craft-intent/SKILL.md) | Strawman-first intent and product vision alignment skill that surfaces unstated assumptions, asks one tight batch of high-leverage questions with defaults, and locks a crisp Vision Brief. |
+| [`craft-ux`](./skills/craft-ux/SKILL.md) | Autonomous 3-phase UX workflow (Deep UX Architecture, Opinionated Build for desktop & mobile, and Pre-Ship Human Use Test) for building calm, intuitive personal web apps. |
 | [`deep-intuition`](./skills/deep-intuition/SKILL.md) | Forces deep intent discovery, architectural pushback, and holistic codebase awareness before executing any non-trivial user request. |
 | [`garmin-coach`](./skills/garmin-coach/SKILL.md) | Master Garmin Coach system for the 12-week 10-Miler training block (Nov 30, 2026 – Feb 21, 2027): readiness checks, workout logging, Sheet sync, and watch uploads. |
 | [`garmin-hub`](./skills/garmin-hub/SKILL.md) | Query Garmin Connect health, sleep, HRV, Body Battery, and activities, and manage structured Garmin Connect workouts via the Personal AI Hub Cloud Run MCP server (includes [`scripts/garmin_hub_cli.py`](./skills/garmin-hub/scripts/garmin_hub_cli.py)). |
